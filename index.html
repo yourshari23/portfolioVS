@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saihari Vavilala — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Nav -->
+  <nav id="nav">
+    <div class="nav-logo">SV</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="mailto:vavilalas23@gmail.com" class="nav-cta">Hire Me →</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag reveal"><span class="dot"></span> Available for work</div>
+      <h1 class="hero-title reveal">
+        <span class="line">Saihari</span>
+        <span class="line accent-line">Vavilala<em>.</em></span>
+      </h1>
+      <p class="hero-sub reveal">Full-Stack Developer — Django & React</p>
+      <p class="hero-desc reveal">
+        I build complete, scalable web applications — from robust Django backends to dynamic React frontends. Currently based in Telangana, India.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="https://github.com/yourshari23" target="_blank" class="btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title reveal">Building things<br><em>that work.</em></h2>
+          <div class="about-stats">
+            <div class="stat reveal">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Years building</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Full-stack projects</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right reveal">
+          <p>
+            I'm a B.Tech graduate in <strong>Artificial Intelligence & Machine Learning</strong> from St. Mary's Engineering College, Hyderabad (2020–2024), with a passion for building full-stack web applications that are both performant and elegant.
+          </p>
+          <p>
+            During my internship, I solo-built <strong>SkoolMitra</strong> — a complete SaaS student management system with role-based access control, real-time dashboards, and a clean Django + React architecture.
+          </p>
+          <p>
+            I take projects from zero to deployed, owning the entire stack — database design, REST APIs, authentication, and responsive UI.
+          </p>
+          <div class="about-links">
+            <a href="https://www.linkedin.com/in/vavilalas23/" target="_blank">LinkedIn ↗</a>
+            <a href="https://github.com/yourshari23" target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">02 — Skills</div>
+      <h2 class="section-title reveal">Tech I work<br><em>with daily.</em></h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal" data-delay="0">
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend</h3>
+          <ul>
+            <li>Python</li>
+            <li>Django</li>
+            <li>Django REST Framework</li>
+            <li>REST APIs</li>
+            <li>MVC Architecture</li>
+          </ul>
+        </div>
+        <div class="skill-card reveal" data-delay="100">
+          <div class="skill-icon">🎨</div>
+          <h3>Frontend</h3>
+          <ul>
+            <li>React.js</li>
+            <li>JavaScript (ES6+)</li>
+            <li>HTML5 & CSS3</li>
+            <li>Bootstrap</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+        <div class="skill-card reveal" data-delay="200">
+          <div class="skill-icon">🗄️</div>
+          <h3>Database & Auth</h3>
+          <ul>
+            <li>MySQL</li>
+            <li>SQLite</li>
+            <li>Role-Based Access Control</li>
+            <li>Authentication Systems</li>
+            <li>Data Modeling</li>
+          </ul>
+        </div>
+        <div class="skill-card reveal" data-delay="300">
+          <div class="skill-icon">🛠️</div>
+          <h3>Tools & Practices</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>Agile Development</li>
+            <li>Code Optimization</li>
+            <li>Debugging</li>
+            <li>API Integration</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">03 — Projects</div>
+      <h2 class="section-title reveal">Things I've<br><em>built.</em></h2>
+
+      <div class="project-card reveal" id="proj1">
+        <div class="project-header">
+          <div>
+            <span class="project-tag">SaaS · Internship</span>
+            <h3>SkoolMitra</h3>
+            <p class="project-role">Student Management System</p>
+          </div>
+          <a href="https://github.com/yourshari23" target="_blank" class="project-link">View on GitHub ↗</a>
+        </div>
+        <p class="project-desc">
+          A complete SaaS-style student management platform built solo during my internship. Admins control counselors, batches, courses, and workflows while counselors manage student enrollments and submit performance reports.
+        </p>
+        <div class="project-features">
+          <div class="feature">🔐 Role-Based Auth (Admin / Counselor)</div>
+          <div class="feature">📊 Responsive Dashboards</div>
+          <div class="feature">📝 Report & Feedback System</div>
+          <div class="feature">🗂️ Scalable Data Models</div>
+        </div>
+        <div class="project-stack">
+          <span>Django</span><span>React.js</span><span>MySQL</span><span>REST API</span><span>RBAC</span><span>Bootstrap</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal" id="proj2">
+        <div class="project-header">
+          <div>
+            <span class="project-tag">Full-Stack · Personal</span>
+            <h3>Student Course Dashboard</h3>
+            <p class="project-role">Course Enrollment Web App</p>
+          </div>
+          <a href="https://github.com/yourshari23" target="_blank" class="project-link">View on GitHub ↗</a>
+        </div>
+        <p class="project-desc">
+          A user-centric dashboard enabling students to securely log in, register, browse courses, and view enrolled course details. Built with clean UX, responsive design, and structured MySQL storage.
+        </p>
+        <div class="project-features">
+          <div class="feature">🔑 Secure Login & Registration</div>
+          <div class="feature">📚 Course Browsing & Enrollment</div>
+          <div class="feature">📱 Fully Responsive UI</div>
+          <div class="feature">🗃️ Structured MySQL Database</div>
+        </div>
+        <div class="project-stack">
+          <span>Django</span><span>React.js</span><span>MySQL</span><span>Bootstrap</span><span>HTML5</span><span>CSS3</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="certs section">
+    <div class="container">
+      <div class="section-label">04 — Certifications</div>
+      <h2 class="section-title reveal">Learning never<br><em>stops.</em></h2>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-org">Kapil IT Skill HUB</div>
+          <div class="cert-name">Python Full-Stack Course</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-org">Kapil IT Skill HUB</div>
+          <div class="cert-name">Python Full-Stack Internship</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-org">FreeCodeCamp</div>
+          <div class="cert-name">Responsive Web Design</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">05 — Contact</div>
+      <div class="contact-inner reveal">
+        <h2 class="contact-title">Let's build<br><em>something.</em></h2>
+        <p class="contact-sub">Open to full-time roles, freelance projects, and collaborations.</p>
+        <a href="mailto:vavilalas23@gmail.com" class="contact-email">vavilalas23@gmail.com →</a>
+        <div class="contact-links">
+          <a href="https://github.com/yourshari23" target="_blank">GitHub</a>
+          <span>·</span>
+          <a href="https://linkedin.com/in/saihari-vavilala" target="_blank">LinkedIn</a>
+          <span>·</span>
+          <a href="tel:9381976536">+91 93819 76536</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <span>© 2025 Saihari Vavilala</span>
+      <span>Designed & Built with ❤️</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
